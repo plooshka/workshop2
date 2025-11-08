@@ -1,0 +1,14 @@
+pandas
+numpy
+matplotlib
+seaborn
+
+scikit-learn
+imbalanced-learn
+catboost
+
+optuna
+optuna-integration 
+
+phik
+shap
